@@ -1,0 +1,23 @@
+{
+  "name": "indiagold-notification-system",
+  "version": "1.0.0",
+  "description": "Simple backend notification routing service for an internship assignment",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "notification",
+    "backend",
+    "express",
+    "sqlite"
+  ],
+  "author": "Copilot",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  }
+}
